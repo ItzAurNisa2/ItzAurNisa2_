@@ -1,5 +1,5 @@
-𝙷𝚎𝚕𝚘𝚘𝚠𝚠 𝙸 𝚊𝚖 𝙰𝚞𝚛^_^!! 
-【🇮🇩】• 【🇬🇧🇪🇸🇨🇳】!! 
+𝙸 𝚊𝚖 𝙰𝚞𝚛^_^!! 
+【🇮🇩】•【🇬🇧🇪🇸🇨🇳】!! 
 
 <img width="385" height="29" alt="Image" src="https://github.com/user-attachments/assets/0c095240-6c57-42b6-bc76-a4c8ada9846c" />
 <img width="500" height="420" alt="Image" src="https://github.com/user-attachments/assets/8f510505-c80d-4571-8c68-4fa512770988" />
